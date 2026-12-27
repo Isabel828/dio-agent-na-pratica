@@ -87,10 +87,22 @@ Quero montar um plano de estudos.
 - Tempo disponível: 1 hora por dia, de segunda a sexta
 ```
 
+Antes de responder, o agente leu o guia da skill e os arquivos sobre a plataforma e pesquisou no site da DIO os módulos do bootcamp. Ele avisou que a trilha é focada em IA generativa, prompts e agentes, e não em SQL. Por isso dividiu a semana em duas partes: segunda a quarta no bootcamp, quinta e sexta em SQL e análise de negócio.
+
+| Semana | Bootcamp (seg a qua, 3 h) | SQL e negócio (qui e sex, 2 h) | Marco |
+|---|---|---|---|
+| 1 | Módulo 1: IA e agentes | `GROUP BY`, `HAVING` e `JOIN` com perguntas de negócio | 5 consultas com pergunta, query e conclusão |
+| 2 | Módulo 2: prompt e contexto | CTEs e subconsultas | Modelo de prompt que transforma perguntas vagas em métricas e consultas |
+| 3 | Módulo 3: assistente de IA | Funções de janela (`ROW_NUMBER`, `RANK`, `LAG`, soma acumulada) | Consultas de crescimento mês a mês e ranking documentadas |
+| 4 | Módulo 4: da spec ao code review | Mini projeto de análise no GitHub | Trilha concluída e projeto pronto para entrevistas |
+
+Total: 4 semanas, 20 horas. O agente deixou claro que a duração é uma estimativa, porque não encontrou a carga horária exata da trilha.
+
 ## Aprendizados
 
 - O agente é o mesmo em qualquer harness: o comportamento vem dos arquivos `AGENTS.md`, da persona e das skills, não do programa onde ele roda.
 - Skills tornam o comportamento previsível. Na etapa de SQL, a skill seguiu o próprio guia: entendeu o problema, pediu a tentativa e deu dicas graduais em vez de entregar a consulta.
+- O agente foi honesto sobre os limites: no plano de estudos, avisou que a trilha não cobre SQL e que a duração era estimada, em vez de inventar.
 - Quanto mais contexto no pedido (objetivo, nível, tempo disponível, estrutura da tabela), mais útil a resposta.
 
 ## Autora
