@@ -123,6 +123,10 @@ Total: 4 semanas, 20 horas. O agente deixou claro que a duração é uma estimat
 - O agente foi honesto sobre os limites: no plano de estudos, avisou que a trilha não cobre SQL e que a duração era estimada, em vez de inventar.
 - Quanto mais contexto no pedido (objetivo, nível, tempo disponível, estrutura da tabela), mais útil a resposta.
 
+## Licença
+
+Conteúdo sob a licença MIT. O DIO Agent é um projeto da [DIO](https://github.com/digitalinnovationone/dio-agent).
+
 ## Autora
 
 **Isabel Conceição Sousa** · [LinkedIn](https://www.linkedin.com/in/isabel-sousa-49b588197/) · [GitHub](https://github.com/Isabel828)
