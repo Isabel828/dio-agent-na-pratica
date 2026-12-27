@@ -41,6 +41,8 @@ Para confirmar a configuração, perguntei: *"Quem é você e o que pode fazer p
 
 Antes de responder, o agente leu os arquivos `agent/persona.md`, `agent/knowledge/dio-platform.md` e `agent/knowledge/learning-experiences.md`. Depois se apresentou como mentor da DIO e listou as skills disponíveis: plano de estudos, destravar desafios, explicar conceitos, revisão de portfólio, caminho AI Builder e pesquisa atualizada.
 
+<img src="prints/1-apresentacao.png" alt="Apresentação do DIO Agent no Antigravity" width="760">
+
 ## Etapa 2: explicar conceito
 
 **Skill:** `explain-concept`
@@ -48,6 +50,14 @@ Antes de responder, o agente leu os arquivos `agent/persona.md`, `agent/knowledg
 **Pedido:** *"Não entendi a diferença entre AUC e KS em modelos de classificação. Pode me explicar com uma analogia?"*
 
 Escolhi um conceito que uso no meu [modelo de risco de crédito](https://github.com/Isabel828/modelo-risco-credito), para testar se a explicação ajudaria a apresentar essas métricas em uma entrevista.
+
+O agente usou a analogia de um filtro de spam com notas de 0 a 100: a AUC olha o filme inteiro, a chance de um spam sorteado ter nota maior que um e-mail normal; o KS tira a foto do melhor momento, a maior distância entre os dois grupos em um único ponto de corte. Também alertou que nenhuma das duas é acurácia.
+
+<img src="prints/2-explicar-conceito-1.png" alt="Pergunta sobre AUC e KS e início da explicação" width="760">
+
+<img src="prints/2-explicar-conceito-2.png" alt="Analogia do filtro de spam para AUC e KS" width="760">
+
+<img src="prints/2-explicar-conceito-3.png" alt="Engano comum entre AUC, KS e acurácia" width="760">
 
 ## Etapa 3: destravar desafio
 
@@ -71,6 +81,12 @@ SELECT YEAR(data_venda) AS ano, MONTH(data_venda) AS mes, SUM(valor) AS faturame
 FROM vendas
 GROUP BY YEAR(data_venda), MONTH(data_venda)
 ```
+
+<img src="prints/3-destravar-desafio-1.png" alt="Pedido de ajuda com a consulta SQL" width="760">
+
+<img src="prints/3-destravar-desafio-2.png" alt="Dica sobre agrupar por ano e mês" width="760">
+
+<img src="prints/3-destravar-desafio-3.png" alt="Funções YEAR e MONTH e consulta atualizada" width="760">
 
 ## Etapa 4: plano de estudos
 
@@ -97,6 +113,8 @@ Antes de responder, o agente leu o guia da skill e os arquivos sobre a plataform
 | 4 | Módulo 4: da spec ao code review | Mini projeto de análise no GitHub | Trilha concluída e projeto pronto para entrevistas |
 
 Total: 4 semanas, 20 horas. O agente deixou claro que a duração é uma estimativa, porque não encontrou a carga horária exata da trilha.
+
+<img src="prints/4-plano-de-estudos-1.png" alt="Pedido do plano de estudos e resposta do agente" width="760">
 
 ## Aprendizados
 
